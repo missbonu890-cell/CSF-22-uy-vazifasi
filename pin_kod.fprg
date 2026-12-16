@@ -1,0 +1,32 @@
+<?xml version="1.0"?>
+<flowgorithm fileversion="4.2">
+    <attributes>
+        <attribute name="name" value="pin_kod"/>
+        <attribute name="authors" value="hp"/>
+        <attribute name="about" value=""/>
+        <attribute name="saved" value="2026-12-16 06:07:14 TK"/>
+        <attribute name="created" value="aHA7REVTS1RPUC1UTjcxQTNWOzIwMjYtMTItMTY7MDY6MDM6MDcgVEs7MjU0OQ=="/>
+        <attribute name="edited" value="aHA7REVTS1RPUC1UTjcxQTNWOzIwMjYtMTItMTY7MDY6MDc6MTQgVEs7MjsyNjYw"/>
+    </attributes>
+    <function name="Main" type="None" variable="">
+        <parameters/>
+        <body>
+            <declare name="pin, urinish" type="Integer" array="False" size=""/>
+            <assign variable="pin" expression="0"/>
+            <assign variable="urinish" expression="0"/>
+            <while expression="pin != 1234 and urinish &lt; 3">
+                <output expression="&quot;PIN-kodni kiriting:&quot;" newline="True"/>
+                <input variable="pin"/>
+                <assign variable="urinish" expression="urinish + 1"/>
+            </while>
+            <if expression="pin == 1234">
+                <then>
+                    <output expression="&quot;Xush kelibsiz!&quot;" newline="True"/>
+                </then>
+                <else>
+                    <output expression="&quot;Karta bloklandi&quot;" newline="True"/>
+                </else>
+            </if>
+        </body>
+    </function>
+</flowgorithm>

@@ -1,0 +1,36 @@
+<?xml version="1.0"?>
+<flowgorithm fileversion="4.2">
+    <attributes>
+        <attribute name="name" value="xarajatlar"/>
+        <attribute name="authors" value="hp"/>
+        <attribute name="about" value=""/>
+        <attribute name="saved" value="2026-12-16 06:02:48 TK"/>
+        <attribute name="created" value="aHA7REVTS1RPUC1UTjcxQTNWOzIwMjYtMTItMTY7MDU6NDY6NTcgVEs7MjU2MA=="/>
+        <attribute name="edited" value="aHA7REVTS1RPUC1UTjcxQTNWOzIwMjYtMTItMTY7MDY6MDI6NDggVEs7MjsyNjYy"/>
+    </attributes>
+    <function name="Main" type="None" variable="">
+        <parameters/>
+        <body>
+            <declare name="xarajat, summa" type="Real" array="False" size=""/>
+            <declare name="sanoq" type="Integer" array="False" size=""/>
+            <assign variable="summa" expression="0"/>
+            <assign variable="sanoq" expression="0"/>
+            <assign variable="xarajat" expression="-1"/>
+            <while expression="xarajat != 0">
+                <output expression="&quot;Xarajatni kiriting (0 - tugatish):&quot;" newline="True"/>
+                <input variable="xarajat"/>
+                <if expression="xarajat &lt; 0">
+                    <then>
+                        <output expression="&quot;Xato!&quot;" newline="True"/>
+                    </then>
+                    <else>
+                        <assign variable="summa" expression="summa + xarajat"/>
+                        <assign variable="sanoq" expression="sanoq + 1"/>
+                    </else>
+                </if>
+            </while>
+            <output expression="&quot;Jami: &quot; &amp; summa" newline="True"/>
+            <output expression="&quot;Xarajatlar soni: &quot; &amp; sanoq" newline="True"/>
+        </body>
+    </function>
+</flowgorithm>
